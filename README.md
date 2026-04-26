@@ -1,1 +1,1 @@
-# switch-statement-program
+Write a C++ program that takes a number from the user (1 to 7) and uses a switch statement to display the corresponding day name (1 = Monday, 2 = Tuesday and so on). If the user enters any other number, display "Invalid day number".
